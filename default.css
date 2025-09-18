@@ -1,0 +1,70 @@
+body {width: 1500px}
+
+/*Header and footer */
+
+#header , #footer {
+background: #FFA500; 
+text-align: center; 
+text-transform: uppercase; 
+font-weight:700;
+font-size: 44px;
+padding:18px 10px;
+text-shadow: 2px 2px 2px #000;
+border-bottom: 1px solid #C76E00;
+color: white;
+}
+
+/*Main content body */
+
+#content {
+background: #D3D3D3;
+}
+
+#content, code {
+overflow: auto
+}
+
+/*Code example section */
+
+code {  
+background: #000;
+color: #16a34a;
+border: 2px solid #16a34a;
+box-shadow: inset 0 0 0 2px #063;
+padding: 10px 12px;
+text-align: left;
+display: inline-block;
+}
+
+/*Navigation */
+
+#navigation {
+float: left;
+width:200px;
+background: #454749;
+}
+
+#navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#navigation, #content {
+height: 600px;
+}
+
+/* Nav link colors */
+
+a:link   { color: #fff; }      /* unvisited = white */
+a:visited{ color: #3b82f6; }   /* visited = blue */
+a {text-decoration: none}
+a:hover { 
+color: #3b82f6;
+font-size: 125%}
+
+#content img {
+  display: block;
+  margin: 0 auto;
+}
+
